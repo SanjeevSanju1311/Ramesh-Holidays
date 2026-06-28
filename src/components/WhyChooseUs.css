@@ -1,0 +1,52 @@
+.why-choose-us {
+  background-color: #f1f8f5;
+}
+.why-content {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+.why-text {
+  flex: 1;
+}
+.why-text .subtitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 12px;
+}
+.why-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+.why-text .accent-text {
+  font-family: var(--font-accent);
+  color: var(--color-primary);
+  font-weight: normal;
+}
+.mt-4 {
+  margin-top: 24px;
+}
+.stats-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  text-align: center;
+}
+.stat-item h3 {
+  font-size: 2rem;
+  margin: 12px 0 4px;
+}
+.stat-item p {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+.stat-icon {
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

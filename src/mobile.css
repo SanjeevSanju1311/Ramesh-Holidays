@@ -1,0 +1,153 @@
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  /* Global */
+  .section {
+    padding: 60px 16px;
+  }
+  .section-title h2 {
+    font-size: 2rem;
+  }
+  
+  /* Navbar removed hardcoded display none */
+  .logo-placeholder .brand-name {
+    font-size: 1.8rem;
+  }
+  .logo-placeholder .brand-tagline {
+    font-size: 0.7rem;
+  }
+  
+  /* Hero */
+  .hero-content .badge {
+    font-size: clamp(0.55rem, 3vw, 0.8rem);
+    padding: 6px 12px;
+    letter-spacing: 0;
+    white-space: nowrap;
+    width: fit-content;
+    margin: 0 auto 24px auto;
+  }
+  .hero {
+    min-height: 80vh;
+    padding-top: 100px;
+  }
+  .hero-content {
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .hero-title {
+    font-size: 3rem;
+  }
+  .hero-title .accent-text {
+    font-size: 3.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.4;
+  }
+  .hero-features {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+  .feature-item {
+    font-size: 0.75rem;
+    padding: 10px 8px;
+    gap: 8px;
+    text-align: left;
+  }
+  .feature-item svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+  
+  /* Booking Widget */
+  .booking-widget {
+    padding: 20px;
+  }
+  .widget-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .widget-tabs {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .search-btn {
+    width: 100%;
+    margin-top: 16px;
+  }
+  
+  /* Popular Packages */
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Modal fixes */
+  .modal-overlay {
+    padding: 10px;
+  }
+  .modal-content {
+    max-height: 95vh;
+  }
+  .modal-image {
+    height: 200px;
+  }
+  .modal-body {
+    padding: 20px;
+  }
+  .modal-body h2 {
+    font-size: 1.5rem;
+  }
+  .modal-footer {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  .modal-footer .btn {
+    width: 100%;
+  }
+  
+  /* Why Choose Us */
+  .why-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .why-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Services */
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact Banner */
+  .contact-container {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+  .contact-info {
+    flex-direction: column;
+  }
+  
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+  }
+}

@@ -1,0 +1,45 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  background-color: var(--color-primary-dark);
+  color: white;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease;
+}
+.loading-screen.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+.loader {
+  text-align: center;
+  animation: pulse 2s infinite ease-in-out;
+}
+.car-loader {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  animation: drive 2s infinite linear;
+}
+.loader h2 {
+  font-family: var(--font-accent);
+  color: white;
+  font-size: 3rem;
+  margin-bottom: 8px;
+}
+.loader p {
+  color: #a3b18a;
+  letter-spacing: 2px;
+}
+
+@keyframes drive {
+  0% { transform: translateX(-50px) rotate(0deg); opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { transform: translateX(50px) rotate(0deg); opacity: 0; }
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
