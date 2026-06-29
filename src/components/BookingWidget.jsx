@@ -16,7 +16,7 @@ function BookingWidget() {
       return;
     }
 
-    const message = `Hi Ramesh holidays, I ${name} am looking for a ${tripType} trip from ${from} to ${to} on ${date}. Please contact me at ${contact}.`;
+    const message = `Hi Ramesh holidays, I am ${name} looking for a ${tripType} trip from ${from} to ${to} on ${date}. Please contact me at ${contact}.`;
     const whatsappUrl = `https://wa.me/919944597940?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   };
