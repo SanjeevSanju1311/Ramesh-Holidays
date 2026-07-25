@@ -1,52 +1,47 @@
 import React from 'react';
 import './AvailableVehicles.css';
 import { Users, Briefcase } from 'lucide-react';
+import amazeImg from '../assets/amaze.png';
+import eecoImg from '../assets/eeco.png';
+import ertigaImg from '../assets/ertiga.png';
+import forceImg from '../assets/force.png';
 
 const vehicles = [
   {
     id: 1,
-    name: 'Honda City',
-    type: 'Premium Sedan',
-    passengers: 4,
-    luggage: 3,
-    image: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=400&q=80',
-    description: 'Perfect for couples or small families offering a smooth, comfortable ride.'
-  },
-  {
-    id: 2,
-    name: 'Innova Crysta',
-    type: 'Luxury SUV',
-    passengers: 7,
-    luggage: 4,
-    image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=400&q=80',
-    description: 'Spacious and luxurious. Ideal for family trips and outstation travel.'
-  },
-  {
-    id: 3,
-    name: 'Tempo Traveller',
-    type: 'Group Van',
-    passengers: 12,
-    luggage: 8,
-    image: 'https://images.unsplash.com/photo-1543465077-db45d34b88a5?auto=format&fit=crop&w=400&q=80',
-    description: 'The ultimate choice for large groups, extended families, and corporate outings.'
-  },
-  {
-    id: 4,
-    name: 'Swift Dzire',
+    name: 'Honda Amaze',
     type: 'Compact Sedan',
     passengers: 4,
     luggage: 2,
-    image: 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=400&q=80',
-    description: 'Economical and comfortable for quick outstation trips and airport drops.'
+    image: amazeImg,
+    description: 'Comfortable and economical sedan for quick outstation trips and city travel.'
   },
   {
-    id: 5,
-    name: 'Toyota Etios',
-    type: 'Standard Sedan',
-    passengers: 4,
+    id: 2,
+    name: 'Suzuki Eeco',
+    type: 'Minivan',
+    passengers: 6,
     luggage: 3,
-    image: 'https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=400&q=80',
-    description: 'Reliable and sturdy vehicle with ample boot space for long journeys.'
+    image: eecoImg,
+    description: 'Spacious and practical minivan, perfect for family getaways and short trips.'
+  },
+  {
+    id: 3,
+    name: 'Maruti Suzuki Ertiga',
+    type: 'MUV',
+    passengers: 7,
+    luggage: 4,
+    image: ertigaImg,
+    description: 'Popular multi-utility vehicle offering comfort and ample space for groups.'
+  },
+  {
+    id: 4,
+    name: 'Force Traveller',
+    type: 'Group Van',
+    passengers: 12,
+    luggage: 8,
+    image: forceImg,
+    description: 'The ultimate choice for large groups, extended families, and corporate outings.'
   }
 ];
 

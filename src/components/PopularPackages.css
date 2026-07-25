@@ -133,6 +133,11 @@
   overflow-y: auto;
   position: relative;
   animation: fadeUp 0.3s ease-out;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+.modal-content::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
 }
 .close-btn {
   position: absolute;
@@ -206,4 +211,32 @@
   background: var(--color-bg-light);
   padding: 20px;
   border-radius: var(--radius-md);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .packages-grid {
+    grid-template-columns: 1fr;
+  }
+  .modal-overlay {
+    padding: 16px;
+    align-items: center; /* Center the modal on mobile */
+  }
+  .modal-content {
+    max-height: 95vh;
+  }
+  .modal-body {
+    padding: 20px;
+  }
+  .modal-footer {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  .modal-footer .btn {
+    width: 100%;
+  }
+  .modal-image {
+    height: 200px;
+  }
 }
